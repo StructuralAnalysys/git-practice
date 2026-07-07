@@ -1,0 +1,5 @@
+Employee ID : EMP101
+Name        : Rahul Sharma
+Department  : Engineering
+Location    : Bangalore
+Status      : Active
